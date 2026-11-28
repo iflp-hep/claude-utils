@@ -1,0 +1,22 @@
+{
+  "name": "atlas-utils",
+  "version": "0.3.0",
+  "description": "Shared ATLAS tools and instructions for Claude. Currently the grid workflow: PanDA task status/errors/retry from bigpanda, output container names, Rucio sizes and replicas and AMI metadata via the rucio-atlas and ami MCP servers, downloads, VOMS proxy checks and stuck-pending diagnosis.",
+  "author": {
+    "name": "iflp-hep"
+  },
+  "keywords": [
+    "atlas",
+    "utils",
+    "grid",
+    "panda",
+    "bigpanda",
+    "prun",
+    "pbook",
+    "rucio",
+    "ami",
+    "voms",
+    "proxy"
+  ],
+  "license": "Apache-2.0"
+}
