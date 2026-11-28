@@ -1,0 +1,23 @@
+{
+  "name": "iflp-hep",
+  "owner": {
+    "name": "iflp-hep"
+  },
+  "metadata": {
+    "description": "Claude Code plugins and skills shared by the IFLP HEP group."
+  },
+  "plugins": [
+    {
+      "name": "atlas-utils",
+      "source": "./plugins/atlas-utils",
+      "description": "ATLAS grid workflow: PanDA task status, errors and retry/kill, output containers, Rucio sizes and replicas, AMI metadata and cross-sections, VOMS proxy checks.",
+      "category": "physics"
+    },
+    {
+      "name": "hep-research",
+      "source": "./plugins/hep-research",
+      "description": "Research project workflow (strategy, tasks, reports, studies, decisions) and HEP literature reviews.",
+      "category": "physics"
+    }
+  ]
+}

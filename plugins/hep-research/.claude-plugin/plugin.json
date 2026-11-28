@@ -1,0 +1,18 @@
+{
+  "name": "hep-research",
+  "version": "0.1.0",
+  "description": "Research workflow skills for HEP analysis: a project structure of strategy, numbered tasks, reports, studies and a decision log (research-project-workflow), and literature reviews across InspireHEP and the web (hep-literature-review).",
+  "author": {
+    "name": "iflp-hep"
+  },
+  "keywords": [
+    "hep",
+    "research",
+    "analysis",
+    "project",
+    "literature",
+    "inspirehep",
+    "review"
+  ],
+  "license": "Apache-2.0"
+}

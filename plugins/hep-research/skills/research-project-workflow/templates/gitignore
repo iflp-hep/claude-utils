@@ -1,0 +1,8 @@
+codes/
+build/
+*.root
+*.h5
+*.parquet
+*.log
+__pycache__/
+.asetup.save
