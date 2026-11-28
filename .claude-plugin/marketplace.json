@@ -14,9 +14,25 @@
       "category": "physics"
     },
     {
-      "name": "hep-research",
-      "source": "./plugins/hep-research",
-      "description": "Research project workflow (strategy, tasks, reports, studies, decisions) and HEP literature reviews.",
+      "name": "research-project-workflow",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/research-project-workflow"],
+      "version": "0.1.0",
+      "author": { "name": "iflp-hep" },
+      "license": "Apache-2.0",
+      "description": "Set up and run a research/analysis project as a strategy plus numbered tasks, reports, studies and a decision log.",
+      "category": "physics"
+    },
+    {
+      "name": "hep-literature-review",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/hep-literature-review"],
+      "version": "0.1.0",
+      "author": { "name": "iflp-hep" },
+      "license": "Apache-2.0",
+      "description": "Research a HEP topic across InspireHEP and the web and write a state-of-the-art review of the most relevant papers.",
       "category": "physics"
     }
   ]
