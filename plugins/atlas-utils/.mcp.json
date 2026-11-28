@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "rucio-atlas": {
+      "type": "stdio",
+      "command": "rucio-mcp-atlas",
+      "args": []
+    },
+    "ami": {
+      "type": "stdio",
+      "command": "ami-mcp-atlas",
+      "args": []
+    }
+  }
+}
